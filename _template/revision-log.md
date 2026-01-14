@@ -1,9 +1,9 @@
 # Revision Log
 
-- [ ] V1 - Immediate: \_**\_/\_\_**/\_\_\_\_
-- [ ] V2 - Next Day: \_**\_/\_\_**/\_\_\_\_
-- [ ] V3 - Weekly: \_**\_/\_\_**/\_\_\_\_
-- [ ] V4 - Monthly: \_**\_/\_\_**/\_\_\_\_
+- [ ] V1 - Immediate:
+- [ ] V2 - Next Day:
+- [ ] V3 - Weekly:
+- [ ] V4 - Monthly:
 
 ---
 
